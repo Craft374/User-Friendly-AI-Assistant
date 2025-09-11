@@ -1,0 +1,9 @@
+history
+
+think
+.idea
+*.json
+api_key.txt
+_prompt_backup.txt
+command.txt
+run.command

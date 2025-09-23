@@ -4,6 +4,8 @@
 
 [기획서 PDF](./기획서.pdf)
 
+https://www.youtube.com/watch?v=Ox97uzMy71I
+
 사용한 파이썬 버전: 1.13
 
 요구사항: Gemini key, 파이썬 1.13 가상환경, 맥OS
